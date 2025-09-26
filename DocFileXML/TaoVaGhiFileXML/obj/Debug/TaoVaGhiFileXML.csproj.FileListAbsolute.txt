@@ -1,0 +1,7 @@
+D:\Desktop\DocFileXML\TaoVaGhiFileXML\bin\Debug\TaoVaGhiFileXML.exe.config
+D:\Desktop\DocFileXML\TaoVaGhiFileXML\bin\Debug\TaoVaGhiFileXML.exe
+D:\Desktop\DocFileXML\TaoVaGhiFileXML\bin\Debug\TaoVaGhiFileXML.pdb
+D:\Desktop\DocFileXML\TaoVaGhiFileXML\obj\Debug\TaoVaGhiFileXML.csproj.AssemblyReference.cache
+D:\Desktop\DocFileXML\TaoVaGhiFileXML\obj\Debug\TaoVaGhiFileXML.csproj.CoreCompileInputs.cache
+D:\Desktop\DocFileXML\TaoVaGhiFileXML\obj\Debug\TaoVaGhiFileXML.exe
+D:\Desktop\DocFileXML\TaoVaGhiFileXML\obj\Debug\TaoVaGhiFileXML.pdb

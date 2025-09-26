@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DocFileXML", "DocFileXML\DocFileXML.csproj", "{547A9DAD-DBB9-48E2-BDBE-DFD4A1C42E21}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaoVaGhiFileXML", "TaoVaGhiFileXML\TaoVaGhiFileXML.csproj", "{98BA216E-4C00-49EE-9FE7-087FE0B08CE8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XmlSerializer", "XmlSerializer\XmlSerializer.csproj", "{BDBCB490-1131-41AB-978F-DDD6BC859D29}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{547A9DAD-DBB9-48E2-BDBE-DFD4A1C42E21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{547A9DAD-DBB9-48E2-BDBE-DFD4A1C42E21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{547A9DAD-DBB9-48E2-BDBE-DFD4A1C42E21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{547A9DAD-DBB9-48E2-BDBE-DFD4A1C42E21}.Release|Any CPU.Build.0 = Release|Any CPU
+		{98BA216E-4C00-49EE-9FE7-087FE0B08CE8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98BA216E-4C00-49EE-9FE7-087FE0B08CE8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98BA216E-4C00-49EE-9FE7-087FE0B08CE8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98BA216E-4C00-49EE-9FE7-087FE0B08CE8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BDBCB490-1131-41AB-978F-DDD6BC859D29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDBCB490-1131-41AB-978F-DDD6BC859D29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDBCB490-1131-41AB-978F-DDD6BC859D29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDBCB490-1131-41AB-978F-DDD6BC859D29}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E1C819A5-E151-410C-BCF9-22ABE39E3A3D}
+	EndGlobalSection
+EndGlobal

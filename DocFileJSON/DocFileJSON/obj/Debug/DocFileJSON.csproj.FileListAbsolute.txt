@@ -1,0 +1,13 @@
+D:\Desktop\DocFileJSON\DocFileJSON\bin\Debug\DocFileJSON.exe.config
+D:\Desktop\DocFileJSON\DocFileJSON\bin\Debug\DocFileJSON.exe
+D:\Desktop\DocFileJSON\DocFileJSON\bin\Debug\DocFileJSON.pdb
+D:\Desktop\DocFileJSON\DocFileJSON\bin\Debug\Newtonsoft.Json.dll
+D:\Desktop\DocFileJSON\DocFileJSON\bin\Debug\Newtonsoft.Json.xml
+D:\Desktop\DocFileJSON\DocFileJSON\obj\Debug\DocFileJSON.csproj.AssemblyReference.cache
+D:\Desktop\DocFileJSON\DocFileJSON\obj\Debug\DocFileJSON.Form1.resources
+D:\Desktop\DocFileJSON\DocFileJSON\obj\Debug\DocFileJSON.Properties.Resources.resources
+D:\Desktop\DocFileJSON\DocFileJSON\obj\Debug\DocFileJSON.csproj.GenerateResource.cache
+D:\Desktop\DocFileJSON\DocFileJSON\obj\Debug\DocFileJSON.csproj.CoreCompileInputs.cache
+D:\Desktop\DocFileJSON\DocFileJSON\obj\Debug\DocFileJSON.csproj.CopyComplete
+D:\Desktop\DocFileJSON\DocFileJSON\obj\Debug\DocFileJSON.exe
+D:\Desktop\DocFileJSON\DocFileJSON\obj\Debug\DocFileJSON.pdb

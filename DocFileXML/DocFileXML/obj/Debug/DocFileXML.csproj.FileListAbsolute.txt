@@ -1,0 +1,7 @@
+D:\Desktop\DocFileXML\DocFileXML\bin\Debug\DocFileXML.exe.config
+D:\Desktop\DocFileXML\DocFileXML\bin\Debug\DocFileXML.exe
+D:\Desktop\DocFileXML\DocFileXML\bin\Debug\DocFileXML.pdb
+D:\Desktop\DocFileXML\DocFileXML\obj\Debug\DocFileXML.csproj.AssemblyReference.cache
+D:\Desktop\DocFileXML\DocFileXML\obj\Debug\DocFileXML.csproj.CoreCompileInputs.cache
+D:\Desktop\DocFileXML\DocFileXML\obj\Debug\DocFileXML.exe
+D:\Desktop\DocFileXML\DocFileXML\obj\Debug\DocFileXML.pdb

@@ -1,0 +1,7 @@
+D:\Desktop\DocFileXML\XmlSerializer\obj\Debug\XmlSerializer.csproj.AssemblyReference.cache
+D:\Desktop\DocFileXML\XmlSerializer\obj\Debug\XmlSerializer.csproj.CoreCompileInputs.cache
+D:\Desktop\DocFileXML\XmlSerializer\bin\Debug\XmlSerializer.exe.config
+D:\Desktop\DocFileXML\XmlSerializer\bin\Debug\XmlSerializer.exe
+D:\Desktop\DocFileXML\XmlSerializer\bin\Debug\XmlSerializer.pdb
+D:\Desktop\DocFileXML\XmlSerializer\obj\Debug\XmlSerializer.exe
+D:\Desktop\DocFileXML\XmlSerializer\obj\Debug\XmlSerializer.pdb
