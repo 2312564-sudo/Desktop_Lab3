@@ -25,7 +25,7 @@ namespace DocFileJSON
         private void button1_Click(object sender, EventArgs e)
         {
             string Str = "";
-            string Path = "D:\\Desktop\\students.json";
+            string Path = "D:\\Desktop\\Lab3\\DocFileJSON\\DocFileJSON\\bin\\Debug\\students.json";
             List<StudentInfo> List = LoadJSON(Path);
             for (int i = 0; i < List.Count; i++)
             {
