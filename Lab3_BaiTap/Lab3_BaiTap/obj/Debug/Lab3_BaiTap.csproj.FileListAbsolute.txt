@@ -1,0 +1,11 @@
+D:\Desktop\Lab3\Lab3_BaiTap\Lab3_BaiTap\bin\Debug\Lab3_BaiTap.exe.config
+D:\Desktop\Lab3\Lab3_BaiTap\Lab3_BaiTap\bin\Debug\Lab3_BaiTap.exe
+D:\Desktop\Lab3\Lab3_BaiTap\Lab3_BaiTap\bin\Debug\Lab3_BaiTap.pdb
+D:\Desktop\Lab3\Lab3_BaiTap\Lab3_BaiTap\obj\Debug\Lab3_BaiTap.csproj.AssemblyReference.cache
+D:\Desktop\Lab3\Lab3_BaiTap\Lab3_BaiTap\obj\Debug\Lab3_BaiTap.FormTTSinhVien.resources
+D:\Desktop\Lab3\Lab3_BaiTap\Lab3_BaiTap\obj\Debug\Lab3_BaiTap.Properties.Resources.resources
+D:\Desktop\Lab3\Lab3_BaiTap\Lab3_BaiTap\obj\Debug\Lab3_BaiTap.FormTimKiem.resources
+D:\Desktop\Lab3\Lab3_BaiTap\Lab3_BaiTap\obj\Debug\Lab3_BaiTap.csproj.GenerateResource.cache
+D:\Desktop\Lab3\Lab3_BaiTap\Lab3_BaiTap\obj\Debug\Lab3_BaiTap.csproj.CoreCompileInputs.cache
+D:\Desktop\Lab3\Lab3_BaiTap\Lab3_BaiTap\obj\Debug\Lab3_BaiTap.exe
+D:\Desktop\Lab3\Lab3_BaiTap\Lab3_BaiTap\obj\Debug\Lab3_BaiTap.pdb

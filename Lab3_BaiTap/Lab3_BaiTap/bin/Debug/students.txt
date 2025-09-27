@@ -1,0 +1,6 @@
+2312791|Lê Thị Mai|Anh|CTK47C|22/11/2005|012584767|0976.654.321|45 Nguyễn Công Trứ, TP Đà Lạt|0|Phương pháp NCKH; Lập trình trên thiết bị di động
+2312792|Phạm Quốc|Bảo|CTK46A|30/08/2003|012584768|0905.777.888|101 Hai Bà Trưng, TP Đà Lạt|0|An toàn và bảo mật hệ thống; Đồ án cơ sở
+2312793|Võ Thị Hồng|Nhung|CTK46B|18/01/2004|012584769|0912.345.678|23 Lý Tự Trọng, TP Đà Lạt|0|Lập trình mạng; Lập trình CSDL; Mạng máy tính
+2312794|Đinh Văn|Khánh|CTK45A|05/05/2002|012584770|0933.999.111|67 Phan Đình Phùng, TP Đà Lạt|0|Hệ điều hành; Lập trình trên thiết bị di động; Phương pháp NCKH
+6131315|5554|64|CTK4444|27/09/2025|131313313|3113.131.131|131313131|1|Mạng máy tính; ljkjbhv
+1234566|ghj|nk|CTK46A|02/09/2025|069945235|0131.364.646|21 Hải Thượng|1|Mạng máy tính; Lập trình CSDL; Lập trình mạng; Phương pháp NCKH

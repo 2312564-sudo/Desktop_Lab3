@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab3_BaiTap", "Lab3_BaiTap\Lab3_BaiTap.csproj", "{1F867432-AD45-44FE-8035-5E5FA347337F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1F867432-AD45-44FE-8035-5E5FA347337F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F867432-AD45-44FE-8035-5E5FA347337F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F867432-AD45-44FE-8035-5E5FA347337F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F867432-AD45-44FE-8035-5E5FA347337F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1CD669D8-2B01-463C-9762-1B5D89DDB259}
+	EndGlobalSection
+EndGlobal
